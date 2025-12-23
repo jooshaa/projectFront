@@ -1,0 +1,21 @@
+.wrapper {
+    display: grid;
+    grid-template-columns: 4fr;
+}
+
+.card {
+    width: 326px;
+    height: 395px;
+}
+
+.img_box {
+    width: 173px;
+    height: 216px;
+    overflow: hidden;
+}
+
+.img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}

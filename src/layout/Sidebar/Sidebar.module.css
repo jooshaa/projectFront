@@ -1,0 +1,110 @@
+.sidebar {
+    position: sticky;
+    top: 0;
+    width: 400px;
+    height: 100vh;
+    background-color: #454545;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    color: white;
+    text-decoration: none;
+
+    transition: background-color 0.2s ease;
+
+}
+
+.make_flex:link,
+.make_flex:visited,
+.make_flex:active {
+    color: #ffffff;
+    text-decoration: none;
+    }
+
+.arrow_adm_wrapper {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 30px;
+
+}
+
+.admin_dashboard {
+    font-size: 28px;
+    /* font-style: semiBold; */
+    /* font: Manrope; */
+    line-height: 100%;
+    font-weight: 600;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding-top: 20px;
+}
+
+.arrow {
+    padding-left: 27px;
+    padding-top: 35px;
+    cursor: pointer;
+}
+
+.admin_dash_box {
+    padding-top: 30px;
+}
+
+.make_flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 40px;
+    width: 330px;
+    border: 8px;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.make_flex:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.box_logout {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 40px;
+    width: 330px;
+    margin-left: 37px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+
+}
+
+.create_manage_wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-left: 37px;
+}
+
+.create_manage_letters {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    /* font-style: semiBold; */
+    /* font: Manrope; */
+}
+
+.active {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* .crt_mng_logout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: space-between;
+    
+} */
